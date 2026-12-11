@@ -1,0 +1,27 @@
+{
+  "nodes": [
+    {
+      "id": "eta",
+      "kind": "evidence",
+      "before": "May 3",
+      "after": "May 8",
+      "depends_on": []
+    },
+    {
+      "id": "launch",
+      "kind": "decision",
+      "before": "May 5",
+      "after": "May 5",
+      "depends_on": [
+        "eta"
+      ]
+    },
+    {
+      "id": "copy",
+      "kind": "task",
+      "before": "Use approved copy",
+      "after": "Use approved copy",
+      "depends_on": []
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "nodes": [
+    {
+      "id": "quota",
+      "kind": "assumption",
+      "before": "100 seats",
+      "after": "80 seats",
+      "depends_on": []
+    },
+    {
+      "id": "cost",
+      "kind": "decision",
+      "before": "Use plan A",
+      "after": "Use plan A",
+      "depends_on": [
+        "quota"
+      ]
+    },
+    {
+      "id": "staff",
+      "kind": "decision",
+      "before": "Two trainers",
+      "after": "Two trainers",
+      "depends_on": [
+        "quota"
+      ]
+    },
+    {
+      "id": "rollout",
+      "kind": "task",
+      "before": "Send invitations",
+      "after": "Send invitations",
+      "depends_on": [
+        "staff",
+        "cost"
+      ]
+    }
+  ]
+}

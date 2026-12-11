@@ -1,0 +1,44 @@
+{
+  "nodes": [
+    {
+      "id": "route",
+      "kind": "evidence",
+      "before": "North gate",
+      "after": "West gate",
+      "depends_on": []
+    },
+    {
+      "id": "vehicle",
+      "kind": "assumption",
+      "before": "Minibus",
+      "after": "Van",
+      "depends_on": []
+    },
+    {
+      "id": "pickup",
+      "kind": "decision",
+      "before": "Meet at gate",
+      "after": "Meet at gate",
+      "depends_on": [
+        "route",
+        "vehicle"
+      ]
+    },
+    {
+      "id": "brief",
+      "kind": "task",
+      "before": "Send route card",
+      "after": "Send revised route card",
+      "depends_on": [
+        "pickup"
+      ]
+    },
+    {
+      "id": "archive",
+      "kind": "task",
+      "before": "File consent forms",
+      "after": "File consent forms",
+      "depends_on": []
+    }
+  ]
+}
